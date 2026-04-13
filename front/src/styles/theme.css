@@ -1,0 +1,15 @@
+:root {
+  --bg-main: #050607;
+  --bg-panel: #111417;
+  --bg-panel-strong: #0a0d0f;
+  --line-main: #2f363c;
+  --line-soft: #20252a;
+  --text-main: #e7ecef;
+  --text-dim: #96a4ad;
+  --text-accent: #7fdde3;
+  --accent-red: #d13f3f;
+  --accent-green: #7cc08a;
+
+  --font-ui: "Bahnschrift", "Yu Gothic UI", "Segoe UI", sans-serif;
+  --font-mono: "Consolas", "Cascadia Mono", "Courier New", monospace;
+}
